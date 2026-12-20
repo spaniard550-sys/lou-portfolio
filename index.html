@@ -25,6 +25,7 @@ html{scroll-behavior:smooth}
 img{max-width:100%}
 @media (max-width: 720px){
   nav{padding:12px 16px!important}
+  .nav-brand{font-size:20px!important}
   .nav-links{flex-wrap:nowrap!important;overflow-x:auto;width:100%;-webkit-overflow-scrolling:touch}
   .nav-links a{flex:none}
   [style*="max-width: 1120px"]:not(nav){padding-left:20px!important;padding-right:20px!important;padding-top:48px!important;padding-bottom:48px!important}
@@ -35,6 +36,7 @@ img{max-width:100%}
   #contact h2{font-size:34px!important}
   .cred-img{height:auto!important;width:100%!important}
   .cp-logo{height:40px!important}
+  .ai-logo{height:40px!important}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
   .stats > div{padding:16px!important}
   .stats > div > div:first-child{font-size:24px!important}
@@ -49,7 +51,7 @@ img{max-width:100%}
 
 <header style="border-bottom: 1px solid #E2E8F0; background: #FFFFFF">
 <nav aria-label="Sections" style="max-width: 1120px; margin: 0 auto; padding: 18px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #0B1220; text-decoration: none">Lou Rodriguez</a>
+<a href="#top" class="nav-brand" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.01em; color: #0B1220; text-decoration: none">Product Craft <span style="color: #1D4ED8">by Lou</span></a>
 <div class="nav-links" style="display: flex; flex-wrap: wrap; gap: 4px">
 <a href="#about" style="padding: 10px 12px; font-size: 14px; font-weight: 500; color: #334155; text-decoration: none">About</a>
 <a href="#competencies" style="padding: 10px 12px; font-size: 14px; font-weight: 500; color: #334155; text-decoration: none">Competencies</a>
@@ -73,11 +75,13 @@ img{max-width:100%}
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 12px">
 <img src="images/credentials.png" class="cred-img" alt="Credentials: PMP, SAFe 5 POPM, SAFe 5 Agilist, Atlassian, Claude" style="height: 92px; width: auto; max-width: 100%; display: block">
 <img src="images/commentpilot-logo.png" class="cp-logo" alt="CommentPilot logo" style="height: 52px; width: auto; display: block">
+<img src="images/agilityinsights-logo.png" class="ai-logo" alt="AgilityInsights logo" style="height: 52px; width: auto; max-width: 100%; display: block">
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px 24px; font-size: 15px; color: #334155">
 <span style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>DC / MD / VA</span>
 <a href="mailto:productcraftbyLou@gmail.com" style="display: flex; align-items: center; gap: 8px; color: #334155"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>productcraftbyLou@gmail.com</a>
 <a href="https://linkedin.com/in/productcraft" style="display: flex; align-items: center; gap: 8px; color: #334155"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"></path></svg>linkedin.com/in/productcraft</a>
+<a href="https://github.com/spaniard550-sys" style="display: flex; align-items: center; gap: 8px; color: #334155"><svg width="18" height="18" viewBox="0 0 24 24" fill="#475569" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>github.com/spaniard550-sys</a>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
 <a href="#projects" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 10px; border: 1px solid #CBD5E1; color: #0B1220; font-weight: 600; text-decoration: none">See projects</a>
@@ -394,6 +398,7 @@ img{max-width:100%}
 <a href="mailto:productcraftbyLou@gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 10px; background: #FFFFFF; color: #0B1220; font-weight: 600; text-decoration: none">Email me</a>
 <a href="https://docs.google.com/document/d/1okatRd9V2eFy2TAcaJQNq4Dlf-Jcfoz371m3uA1W2Js/export?format=pdf" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 10px; border: 1px solid #475569; color: #FFFFFF; font-weight: 600; text-decoration: none">Download resume</a>
 <a href="https://linkedin.com/in/productcraft" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 10px; border: 1px solid #475569; color: #FFFFFF; font-weight: 600; text-decoration: none">LinkedIn</a>
+<a href="https://github.com/spaniard550-sys" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 10px; border: 1px solid #475569; color: #FFFFFF; font-weight: 600; text-decoration: none">GitHub</a>
 </div>
 <p style="margin: 48px 0 0; padding-top: 24px; border-top: 1px solid #1E293B; font-size: 14px; color: #94A3B8">© 2026 Lou Rodriguez</p>
 </div>
